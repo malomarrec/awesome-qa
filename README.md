@@ -13,7 +13,6 @@ A curated list of QA and end-to-end testing tools [![Awesome](https://awesome.re
 Playwright utilities:
 
 - [heal-playwright-tracer](https://github.com/heal-dev/heal-playwright-tracer): open-source statement-level Playwright tracer, that enriches the trace to allow for easy test interpretation with agents.
-- [Keploy mock](https://keploy.io/docs/running-keploy/mock-your-tests/): network-layer mocking for existing Playwright and Jest suites with no SDK; records outgoing dependency calls and scopes the mocks per Playwright worker.
 - Your utility here!
 
 ## End-to-End Testing Frameworks
@@ -48,6 +47,7 @@ Browser automation frameworks and end-to-end testing ecosystems.
 - [BitDive](https://bitdive.io/). Zero-code API testing for Java/Kotlin. Captures runtime API traffic and replays scenarios with auto-generated mocks.
 - [Meticulous](https://meticulous.ai/). Automatically catch UI bugs on your web application by replaying user traffic. Testing out of the box with no maintenance burden.
 - [BugBug](https://bugbug.io). A codeless test automation tool designed for SaaS teams to automate E2E testing of web apps and websites.
+- [Keploy](https://keploy.io/regression-testing). Open-source API regression testing tool. Records real API traffic and replays it as regression tests, with auto-generated mocks for databases and third-party APIs. No code changes needed. ![Keploy stars](https://img.shields.io/github/stars/keploy/keploy?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)
 
 ## AI-based Testing
 
