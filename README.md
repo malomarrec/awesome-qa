@@ -64,6 +64,7 @@ Browser automation frameworks and end-to-end testing ecosystems.
 - [Browserstack](https://www.browserstack.com/).
 - [Mabl](https://www.mabl.com/). Low-code test automation platform.
 - [Sauce Labs](https://saucelabs.com/).
+- [TestingBot](https://testingbot.com/). Cloud of real desktop browsers and physical iOS and Android devices for automated (Selenium, Playwright, Appium, Cypress) and manual testing.
 - [Smart Bear](https://smartbear.com/).
 
 ## Test Case Management and Reporting
