@@ -35,6 +35,7 @@ Browser automation frameworks and end-to-end testing ecosystems.
 - [Reg Suit](https://reg-viz.github.io/reg-suit/). Visual regression testing tool. ![Reg suit stars](https://img.shields.io/github/stars/reg-viz/reg-suit?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)
 - [Lost Pixel](https://lost-pixel.com/). Open source visual regression testing. ![Lost pixel stars](https://img.shields.io/github/stars/lost-pixel/lost-pixel?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)
 - [Argos CI](https://argos-ci.com/). ![Argos CI stars](https://img.shields.io/github/stars/argos-ci/argos?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)
+- [TestMu AI SmartUI](https://www.testmuai.com/visual-testing-tool/). Visual regression testing for web pages, native mobile screens, Figma designs and PDFs against approved baselines.
 
 ## Load Testing
 - [K6](https://k6.io/). Open source load testing framework built with Go and JavaScript. Highly performant, and extensible to support other types of testing. ![k6 stars](https://img.shields.io/github/stars/grafana/k6?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)
@@ -60,7 +61,7 @@ Browser automation frameworks and end-to-end testing ecosystems.
 - [Testim](https://www.testim.io/). AI test automation plaform. Pioneers in self-healing tests.
 - [Functionize](https://www.functionize.com/). AI-powered tests, no selectors used.
 - [Autify](https://autify.com/). No-code end-to-end testing platform for QA teams.
-- [LambdaTest](https://www.lambdatest.com/). End-to-end testing cloud.
+- [TestMu AI (formerly LambdaTest)](https://www.testmuai.com/). End-to-end testing cloud.
 - [Browserstack](https://www.browserstack.com/).
 - [Mabl](https://www.mabl.com/). Low-code test automation platform.
 - [Sauce Labs](https://saucelabs.com/).
@@ -75,3 +76,4 @@ Browser automation frameworks and end-to-end testing ecosystems.
 - [Allure](https://qameta.io/allure-report/). Open-source reporting platform with self-host and enterprise options. ![Allure stars](https://img.shields.io/github/stars/allure-framework/allure2?style=flat-square&logo=github&labelColor=%230D1117&color=%23161B22)
 - [TestDino](https://testdino.com/). A test reporting, intelligence, and management platform that turns noisy automated runs into centralized dashboards, AI-classified failures, and scheduled reports so teams can understand, act on, and govern their test suites with far less manual effort.
 - [Qualflare](https://qualflare.com/). AI test management and observability platform: history-based flaky-test detection, failure clustering by root cause, and release-risk scoring across 23 frameworks.
+- [TestMu AI Test Manager](https://www.testmuai.com/test-management/). Test management for manual and automated test cases, with two-way Jira and Azure DevOps sync.
