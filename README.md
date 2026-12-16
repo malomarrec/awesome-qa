@@ -53,7 +53,7 @@ Browser automation frameworks and end-to-end testing ecosystems.
 - [TestRigor](https://testrigor.com/). Describe end-to-end tests in natural language.
 - [TestersAI](https://www.testersai.com/). Mysterious claims to be "converting the brains of the best testers into AI".
 - [Octomind](https://www.octomind.dev/). Auto-generated, run and maintained Playwright tests with AI-assisted test case discovery.
-- [gripui](https://gripui.com/go/gh-malomarrec-qa?to=pricing). Local CLI and stdio MCP server that lets AI agents drive local Chrome (CDP) or Firefox (WebDriver BiDi) using structured page state and numbered action refs, with mid-run human handoff for logins, 2FA, and CAPTCHAs. Commercial license ($129/yr Solo Dev, $499/yr Pro Runner; no free tier; [GitHub](https://github.com/DO-SAY-GO/gripui)).
+- [gripui](https://gripui.com/docs). Local CLI and stdio MCP server that lets AI agents drive local Chrome (CDP) or Firefox (WebDriver BiDi) using structured page state and numbered action refs, with mid-run human handoff for logins, 2FA, and CAPTCHAs. Commercial license ($129/yr Solo Dev, $499/yr Pro Runner; no free tier; [GitHub](https://github.com/DO-SAY-GO/gripui)).
   
 ## Enterprise Platforms
 
